@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GHSS Satwari — Python Quiz</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <div class="container app-card">
+
+    <!-- Start Page -->
+    <div id="startScreen">
+      <h1 style="color:red; font-weight:bold;"><center>GHSS Satwari</center></h1>
+      <h2 style="color:red; font-weight:bold;"><center>Fill in the Blanks Test on Python Programming for Class XII</center></h2>
+      <div class="meta-row">
+        <label>Your Name:</label>
+        <input type="text" id="candidateName" class="meta-input" required>
+      </div>
+      <div class="meta-row">
+        <label>Roll No:</label>
+        <input type="text" id="rollno" class="meta-input" required>
+      </div>
+      <div class="submit-row">
+        
+		<button class="app-button" onclick="startQuiz()">Start Quiz</button>
+
+      </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" style="display:none;">
+      <div id="timerDisplay" class="timer">Time Left: 30s</div>
+      <div id="questionContainer" class="question-card"></div>
+      <div class="submit-row">
+        <button id="nextButton" onclick="nextQuestion()">Next</button>
+      </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="resultScreen" style="display:none;">
+      <h1 style="color:red; font-weight:bold; text-align:center;">Results</h1>
+      <div id="resultSummary"></div>
+      <div class="submit-row">
+        <button onclick="downloadPDF()">Download PDF</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="quiz1.js"></script>
+</body>
+</html>
