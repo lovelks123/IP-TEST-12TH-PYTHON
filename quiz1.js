@@ -34,7 +34,7 @@ const questions = [
   { text: "33. Pandas provides two main data structures: Series and ____.", id: "Q33", correct: "DATAFRAME" },
   { text: "34. Pandas is a Python library mainly used for ____ analysis.", id: "Q34", correct: "DATA" },
   { text: "35. To delete a dictionary completely, use the ____ keyword.", id: "Q35", correct: "DEL" },
-  { text: "36. The method ____ removes and returns a value by key.", id: "Q36", correct: "POP()" },
+  { text: "36. The method ____ removes and returns a value by key.", id: "Q36", correct: "POPY()" },
   { text: "37. The method ____ sorts the list in ascending order by default.", id: "Q37", correct: "SORT()" },
   { text: "38. The method ____ sorts the list in ascending order by default.", id: "Q38", correct: "SORT()" },
   { text: "39. An empty list is created using ____.", id: "Q39", correct: "[]" },
